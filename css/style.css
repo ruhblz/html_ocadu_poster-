@@ -1,0 +1,122 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(44, 44, 44) url('../2025-Toronto-OCAD-University-1500px.jpg') center center / cover no-repeat fixed;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#titles {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+#titles h1 {
+  font-size: clamp(2.5rem, 3.7vw, 4.5rem);
+  line-height: 1.05;
+  margin-bottom: 16px;
+  color: white;
+}
+
+#titles h2 {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  margin-bottom: 24px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+#titles .date,
+#titles .time,
+#titles .location,
+#titles .room {
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+#speakers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px 40px;
+}
+
+.event {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+  min-height: 520px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: visible;
+}
+
+.event-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  padding: 24px;
+  overflow: auto;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 1;
+}
+
+.event-content > h3 {
+  margin: 0;
+  color: white;
+}
+
+.content-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.content-column h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.content-column p {
+  margin: 0;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+.drag-box {
+  position: absolute;
+  min-height: 450px;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.943);
+  color: rgb(154, 154, 154);
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.736);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+}
+
+.drag-box.dragging {
+  cursor: grabbing;
+  transform: scale(1.02);
+  box-shadow: 0 24px 48px rgb(0, 0, 0);
+}
+
